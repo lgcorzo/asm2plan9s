@@ -1,2 +1,5 @@
 .idea
 asm2plan9s
+.code-review-graph/
+graphify-out/
+*.log
