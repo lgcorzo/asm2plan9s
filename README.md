@@ -14,7 +14,7 @@ Maintained fork of [minio/asm2plan9s](https://github.com/minio/asm2plan9s) (arch
 ## 🛡️ Dark Gravity Factory: Technological Sovereignty & Security Rationale
 
 ### 1. Architectural Role in Dark Gravity
-In the **Dark Gravity Autonomous CA/CD Software Factory (V7.2 / V7.3)**, Translates AMD64 assembly instructions into Plan 9 bytes for Go assembly, powering low-level SIMD assembly compilation for Dark Gravity's cryptographic primitives.
+In the **Dark Gravity Autonomous CA/CD Software Factory**, Translates AMD64 assembly instructions into Plan 9 bytes for Go assembly, powering low-level SIMD assembly compilation for Dark Gravity's cryptographic primitives.
 
 ### 2. Supply-Chain Sovereignty & Independent Maintenance
 - **Insulation from Upstream License Closures:** When upstream open-source projects close distributions or alter licensing terms, Dark Gravity maintains **semantic mirrors and patched forks** to reduce dependency on upstream commercial distribution shifts.
